@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T22:05-03:00",
+ "atualizado": "2026-11-29T04:09-03:00",
  "fonte": "Amazon, Mercado Livre, Zoom, lacadordeofertas.com.br, webcontinental.com.br",
  "produtos": [
   {
@@ -15,7 +15,7 @@
    "n_lojas": 1,
    "aproximado": true,
    "analise": {
-    "dias_historico": 54,
+    "dias_historico": 55,
     "mediana": 909.14,
     "minimo": 852.33,
     "maximo": 1181.89,
@@ -246,6 +246,10 @@
     [
      "2026-11-28",
      1181.89
+    ],
+    [
+     "2026-11-29",
+     1181.89
     ]
    ]
   },
@@ -262,7 +266,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 54,
+    "dias_historico": 55,
     "mediana": 360.99,
     "minimo": 360.99,
     "maximo": 360.99,
@@ -493,6 +497,10 @@
     [
      "2026-11-28",
      360.99
+    ],
+    [
+     "2026-11-29",
+     360.99
     ]
    ]
   },
@@ -509,7 +517,7 @@
    "n_lojas": 1,
    "aproximado": true,
    "analise": {
-    "dias_historico": 25,
+    "dias_historico": 26,
     "mediana": 379.0,
     "minimo": 379.0,
     "maximo": 379.0,
@@ -624,6 +632,10 @@
     [
      "2026-11-28",
      379.0
+    ],
+    [
+     "2026-11-29",
+     379.0
     ]
    ]
   },
@@ -640,7 +652,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 43,
+    "dias_historico": 44,
     "mediana": 319.9,
     "minimo": 299.9,
     "maximo": 319.9,
@@ -827,6 +839,10 @@
     [
      "2026-11-28",
      303.9
+    ],
+    [
+     "2026-11-29",
+     319.9
     ]
    ]
   },
@@ -843,7 +859,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 49,
+    "dias_historico": 50,
     "mediana": 3157.0,
     "minimo": 1872.9,
     "maximo": 4239.99,
@@ -1054,6 +1070,10 @@
     [
      "2026-11-28",
      4239.99
+    ],
+    [
+     "2026-11-29",
+     4239.99
     ]
    ]
   },
@@ -1070,7 +1090,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 10,
+    "dias_historico": 11,
     "mediana": 149.9,
     "minimo": 149.9,
     "maximo": 149.9,
@@ -1125,6 +1145,10 @@
     [
      "2026-11-28",
      149.9
+    ],
+    [
+     "2026-11-29",
+     149.9
     ]
    ]
   },
@@ -1141,7 +1165,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 10,
+    "dias_historico": 11,
     "mediana": 129.9,
     "minimo": 129.9,
     "maximo": 129.9,
@@ -1196,6 +1220,10 @@
     [
      "2026-11-28",
      129.9
+    ],
+    [
+     "2026-11-29",
+     129.9
     ]
    ]
   },
@@ -1212,16 +1240,16 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 6,
-    "mediana": null,
-    "minimo": null,
-    "maximo": null,
-    "minimo_data": null,
-    "dif_mediana": null,
+    "dias_historico": 7,
+    "mediana": 48.93,
+    "minimo": 48.93,
+    "maximo": 48.93,
+    "minimo_data": "2026-11-22",
+    "dif_mediana": 0.0,
     "pico_recente": null,
-    "veredito": "curto",
-    "titulo": "Histórico curto",
-    "explicacao": "Ainda há poucos dias de histórico para julgar este preço."
+    "veredito": "normal",
+    "titulo": "Preço normal",
+    "explicacao": "Perto do preço normal dos últimos 30 dias (R$ 48,93). O mínimo já visto foi R$ 48,93."
    },
    "serie": [
     [
@@ -1250,6 +1278,10 @@
     ],
     [
      "2026-11-28",
+     48.93
+    ],
+    [
+     "2026-11-29",
      48.93
     ]
    ]

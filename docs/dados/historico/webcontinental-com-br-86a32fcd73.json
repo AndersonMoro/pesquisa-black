@@ -28,6 +28,10 @@
   "2026-11-28": {
    "preco": 48.93,
    "loja": "webcontinental.com.br"
+  },
+  "2026-11-29": {
+   "preco": 48.93,
+   "loja": "webcontinental.com.br"
   }
  },
  "coletas": [
@@ -261,6 +265,12 @@
   },
   {
    "quando": "2026-11-28T22:05-03:00",
+   "preco": 48.93,
+   "loja": "webcontinental.com.br",
+   "n_lojas": 1
+  },
+  {
+   "quando": "2026-11-29T04:09-03:00",
    "preco": 48.93,
    "loja": "webcontinental.com.br",
    "n_lojas": 1

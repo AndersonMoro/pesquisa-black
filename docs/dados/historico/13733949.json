@@ -220,6 +220,10 @@
   "2026-11-28": {
    "preco": 360.99,
    "loja": "Magazine Luiza"
+  },
+  "2026-11-29": {
+   "preco": 360.99,
+   "loja": "Magazine Luiza"
   }
  },
  "coletas": [
@@ -873,6 +877,12 @@
   },
   {
    "quando": "2026-11-28T22:05-03:00",
+   "preco": 360.99,
+   "loja": "Magazine Luiza",
+   "n_lojas": 1
+  },
+  {
+   "quando": "2026-11-29T04:09-03:00",
    "preco": 360.99,
    "loja": "Magazine Luiza",
    "n_lojas": 1
