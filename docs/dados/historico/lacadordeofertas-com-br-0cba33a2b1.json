@@ -512,6 +512,12 @@
    "preco": 149.9,
    "loja": "lacadordeofertas.com.br",
    "n_lojas": 1
+  },
+  {
+   "quando": "2026-11-29T19:47-03:00",
+   "preco": 149.9,
+   "loja": "lacadordeofertas.com.br",
+   "n_lojas": 1
   }
  ],
  "lojas": {},
