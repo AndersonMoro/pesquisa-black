@@ -668,6 +668,12 @@
    "preco": 4239.99,
    "loja": "Magazine Luiza",
    "n_lojas": 1
+  },
+  {
+   "quando": "2026-11-29T08:06-03:00",
+   "preco": 4239.99,
+   "loja": "Magazine Luiza",
+   "n_lojas": 1
   }
  ],
  "lojas": {
