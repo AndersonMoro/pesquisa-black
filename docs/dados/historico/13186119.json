@@ -206,7 +206,7 @@
    "loja": "Magazine Luiza"
   },
   "2026-11-30": {
-   "preco": 1872.9,
+   "preco": 1779.25,
    "loja": "Amazon"
   }
  },
@@ -714,6 +714,12 @@
    "preco": 1872.9,
    "loja": "Amazon",
    "n_lojas": 2
+  },
+  {
+   "quando": "2026-11-30T10:29-03:00",
+   "preco": 4239.99,
+   "loja": "Magazine Luiza",
+   "n_lojas": 1
   }
  ],
  "lojas": {
