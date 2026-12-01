@@ -574,6 +574,12 @@
    "preco": 129.9,
    "loja": "lacadordeofertas.com.br",
    "n_lojas": 1
+  },
+  {
+   "quando": "2026-12-01T09:37-03:00",
+   "preco": 129.9,
+   "loja": "lacadordeofertas.com.br",
+   "n_lojas": 1
   }
  ],
  "lojas": {},

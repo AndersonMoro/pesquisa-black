@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T08:06-03:00",
+ "atualizado": "2026-12-01T09:37-03:00",
  "fonte": "Amazon, Mercado Livre, Zoom, lacadordeofertas.com.br, webcontinental.com.br",
  "produtos": [
   {
@@ -1357,12 +1357,12 @@
    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_804684-MLB91955878105_092025-V-mala-de-viagem-avio-policarbonato-10kg.webp",
    "entrada": "https://produto.mercadolivre.com.br/MLB-5233249998-mala-de-viagem-avio-policarbonato-10kg-_JM",
    "alvo": null,
-   "preco": 310.0,
+   "preco": 403.0,
    "loja": "Mercado Livre",
    "fonte": "Mercado Livre",
    "n_lojas": 1,
    "favorito": true,
-   "obs": "23% OFF (de R$ 403). Frete grátis",
+   "obs": "Frete grátis",
    "analise": {
     "dias_historico": 2,
     "mediana": null,
@@ -1383,6 +1383,10 @@
     [
      "2026-11-30",
      310.0
+    ],
+    [
+     "2026-12-01",
+     403.0
     ]
    ]
   },
@@ -1393,12 +1397,12 @@
    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_851084-MLB114187941369_072026-V.webp",
    "entrada": "https://www.mercadolivre.com.br/regata-masculina-modeladora-slim-alta-compressao-cinta-homem/up/MLBU4220998477",
    "alvo": null,
-   "preco": 39.9,
+   "preco": 59.9,
    "loja": "Mercado Livre",
    "fonte": "Mercado Livre",
    "n_lojas": 1,
    "favorito": true,
-   "obs": "R$ 38,90 com cupom. Frete grátis",
+   "obs": "Frete grátis",
    "analise": {
     "dias_historico": 3,
     "mediana": null,
@@ -1423,6 +1427,10 @@
     [
      "2026-11-30",
      39.9
+    ],
+    [
+     "2026-12-01",
+     59.9
     ]
    ]
   },
@@ -1433,12 +1441,12 @@
    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_621731-MLB105977865256_022026-V.webp",
    "entrada": "https://www.mercadolivre.com.br/camisas-plus-size-termica-segunda-pele-protecao-uv-premium/up/MLBU3928471781",
    "alvo": null,
-   "preco": 24.0,
+   "preco": 29.9,
    "loja": "Mercado Livre",
    "fonte": "Mercado Livre",
    "n_lojas": 1,
    "favorito": true,
-   "obs": "39% OFF (de R$ 39,90). Frete grátis",
+   "obs": "25% OFF (de R$ 39,90). Frete grátis",
    "analise": {
     "dias_historico": 3,
     "mediana": null,
@@ -1463,6 +1471,10 @@
     [
      "2026-11-30",
      24.0
+    ],
+    [
+     "2026-12-01",
+     29.9
     ]
    ]
   },
@@ -1495,6 +1507,10 @@
     [
      "2026-11-30",
      24.98
+    ],
+    [
+     "2026-12-01",
+     24.98
     ]
    ]
   },
@@ -1510,7 +1526,7 @@
    "fonte": "Amazon",
    "n_lojas": 1,
    "favorito": true,
-   "obs": "34% off em oferta por tempo limitado",
+   "obs": "Entrega grátis para membros Prime",
    "analise": {
     "dias_historico": 2,
     "mediana": null,
@@ -1530,6 +1546,10 @@
     ],
     [
      "2026-11-30",
+     21.09
+    ],
+    [
+     "2026-12-01",
      21.09
     ]
    ]
@@ -1567,6 +1587,10 @@
     [
      "2026-11-30",
      149.99
+    ],
+    [
+     "2026-12-01",
+     149.99
     ]
    ]
   },
@@ -1577,12 +1601,12 @@
    "imagem": "https://m.media-amazon.com/images/I/41GKXibdkIL._SS135_.jpg",
    "entrada": "https://www.amazon.com.br/dp/B0H73CT1C9",
    "alvo": null,
-   "preco": 39.99,
+   "preco": 35.99,
    "loja": "Amazon",
    "fonte": "Amazon",
    "n_lojas": 1,
    "favorito": true,
-   "obs": "Entrega grátis para membros Prime",
+   "obs": "A Amazon diz: preço caiu 10% (custava R$ 39,99 quando foi adicionado). Entrega grátis para membros Prime",
    "analise": {
     "dias_historico": 2,
     "mediana": null,
@@ -1603,46 +1627,10 @@
     [
      "2026-11-30",
      39.99
-    ]
-   ]
-  },
-  {
-   "id": "amz-B0GV5XP2R3",
-   "nome": "Kit 3 Essências Via Aroma Lavanda Francesa Bamboo e Vanilla 30ml | Para aromatização de salas, quartos, banheiros e escritórios.",
-   "url": "https://www.amazon.com.br/dp/B0GV5XP2R3",
-   "imagem": "https://m.media-amazon.com/images/I/41CPCqAtitL._SS135_.jpg",
-   "entrada": "https://www.amazon.com.br/dp/B0GV5XP2R3",
-   "alvo": null,
-   "preco": 44.91,
-   "loja": "Amazon",
-   "fonte": "Amazon",
-   "n_lojas": 1,
-   "favorito": true,
-   "obs": "10% off em oferta por tempo limitado",
-   "analise": {
-    "dias_historico": 3,
-    "mediana": null,
-    "minimo": null,
-    "maximo": null,
-    "minimo_data": null,
-    "dif_mediana": null,
-    "pico_recente": null,
-    "veredito": "curto",
-    "titulo": "Histórico curto",
-    "explicacao": "Ainda há poucos dias de histórico para julgar este preço."
-   },
-   "serie": [
-    [
-     "2026-11-21",
-     44.91
     ],
     [
-     "2026-11-26",
-     44.91
-    ],
-    [
-     "2026-11-30",
-     44.91
+     "2026-12-01",
+     35.99
     ]
    ]
   }

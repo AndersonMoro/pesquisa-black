@@ -8,6 +8,10 @@
   "2026-11-30": {
    "preco": 39.99,
    "loja": "Amazon"
+  },
+  "2026-12-01": {
+   "preco": 35.99,
+   "loja": "Amazon"
   }
  },
  "coletas": [
@@ -20,6 +24,12 @@
   {
    "quando": "2026-11-30T10:29-03:00",
    "preco": 39.99,
+   "loja": "Amazon",
+   "n_lojas": 1
+  },
+  {
+   "quando": "2026-12-01T09:37-03:00",
+   "preco": 35.99,
    "loja": "Amazon",
    "n_lojas": 1
   }
