@@ -1,2 +1,2 @@
 # Mudar este arquivo no main dispara uma coleta (usado pelo agendador externo).
-2026-11-30T21:05Z
+2026-12-01T01:06Z
