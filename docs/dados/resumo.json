@@ -1,1102 +1,7 @@
 {
- "atualizado": "2026-11-30T22:06-03:00",
- "fonte": "Amazon, Mercado Livre, Zoom, lacadordeofertas.com.br, webcontinental.com.br",
+ "atualizado": "2026-12-01T03:42-03:00",
+ "fonte": "Amazon, Mercado Livre, lacadordeofertas.com.br, webcontinental.com.br",
  "produtos": [
-  {
-   "id": "13660715",
-   "nome": "Perfume Unisex Al Haramain Amber Oud Exclusif Bleu Extrait De Parfum 60 Ml",
-   "url": "https://www.zoom.com.br/perfume/perfume-unisex-al-haramain-amber-oud-exclusif-bleu-extrait-de-parfum-60-ml",
-   "imagem": "https://image.zst.com.br/5DB00CAC83F47CBA0AACFD3BE6BCEAFC_810_590.jpg",
-   "entrada": "Nardo Oud Extrait de Parfum",
-   "alvo": null,
-   "preco": 1181.89,
-   "loja": "Webcontinental",
-   "fonte": "Zoom",
-   "n_lojas": 1,
-   "aproximado": true,
-   "analise": {
-    "dias_historico": 56,
-    "mediana": 909.14,
-    "minimo": 852.33,
-    "maximo": 1181.89,
-    "minimo_data": "2026-10-28",
-    "dif_mediana": 30.0,
-    "pico_recente": 1181.89,
-    "veredito": "caro",
-    "titulo": "Acima do normal",
-    "explicacao": "30% acima do preço normal (R$ 909,14). Se aparecer 'desconto' em cima disso, desconfie."
-   },
-   "serie": [
-    [
-     "2026-10-05",
-     945.43
-    ],
-    [
-     "2026-10-06",
-     945.43
-    ],
-    [
-     "2026-10-07",
-     945.43
-    ],
-    [
-     "2026-10-08",
-     945.43
-    ],
-    [
-     "2026-10-09",
-     945.43
-    ],
-    [
-     "2026-10-10",
-     945.43
-    ],
-    [
-     "2026-10-11",
-     945.43
-    ],
-    [
-     "2026-10-12",
-     945.43
-    ],
-    [
-     "2026-10-13",
-     945.43
-    ],
-    [
-     "2026-10-14",
-     945.43
-    ],
-    [
-     "2026-10-15",
-     945.43
-    ],
-    [
-     "2026-10-16",
-     945.43
-    ],
-    [
-     "2026-10-17",
-     945.43
-    ],
-    [
-     "2026-10-18",
-     945.43
-    ],
-    [
-     "2026-10-19",
-     945.43
-    ],
-    [
-     "2026-10-20",
-     945.43
-    ],
-    [
-     "2026-10-21",
-     945.43
-    ],
-    [
-     "2026-10-22",
-     945.43
-    ],
-    [
-     "2026-10-23",
-     945.43
-    ],
-    [
-     "2026-10-24",
-     945.43
-    ],
-    [
-     "2026-10-25",
-     945.43
-    ],
-    [
-     "2026-10-26",
-     945.43
-    ],
-    [
-     "2026-10-27",
-     945.43
-    ],
-    [
-     "2026-10-28",
-     852.33
-    ],
-    [
-     "2026-10-29",
-     852.33
-    ],
-    [
-     "2026-10-30",
-     852.33
-    ],
-    [
-     "2026-10-31",
-     852.33
-    ],
-    [
-     "2026-11-01",
-     852.33
-    ],
-    [
-     "2026-11-02",
-     852.33
-    ],
-    [
-     "2026-11-03",
-     852.33
-    ],
-    [
-     "2026-11-04",
-     909.14
-    ],
-    [
-     "2026-11-05",
-     909.14
-    ],
-    [
-     "2026-11-06",
-     909.14
-    ],
-    [
-     "2026-11-07",
-     909.14
-    ],
-    [
-     "2026-11-08",
-     909.14
-    ],
-    [
-     "2026-11-09",
-     909.14
-    ],
-    [
-     "2026-11-10",
-     909.14
-    ],
-    [
-     "2026-11-11",
-     909.14
-    ],
-    [
-     "2026-11-12",
-     909.14
-    ],
-    [
-     "2026-11-13",
-     909.14
-    ],
-    [
-     "2026-11-14",
-     909.14
-    ],
-    [
-     "2026-11-15",
-     909.14
-    ],
-    [
-     "2026-11-16",
-     909.14
-    ],
-    [
-     "2026-11-17",
-     909.14
-    ],
-    [
-     "2026-11-18",
-     909.14
-    ],
-    [
-     "2026-11-19",
-     909.14
-    ],
-    [
-     "2026-11-20",
-     1181.89
-    ],
-    [
-     "2026-11-21",
-     1181.89
-    ],
-    [
-     "2026-11-22",
-     1181.89
-    ],
-    [
-     "2026-11-23",
-     1181.89
-    ],
-    [
-     "2026-11-24",
-     1181.89
-    ],
-    [
-     "2026-11-25",
-     1181.89
-    ],
-    [
-     "2026-11-26",
-     1181.89
-    ],
-    [
-     "2026-11-27",
-     1181.89
-    ],
-    [
-     "2026-11-28",
-     1181.89
-    ],
-    [
-     "2026-11-29",
-     1181.89
-    ],
-    [
-     "2026-11-30",
-     1181.89
-    ]
-   ]
-  },
-  {
-   "id": "13733949",
-   "nome": "Armaf Club De Nuit Urban Man Elixir Eau De Parfum - Perfume Masculino",
-   "url": "https://www.zoom.com.br/perfume/armaf-club-de-nuit-urban-man-elixir-eau-de-parfum-perfume-masculino",
-   "imagem": "https://image.zst.com.br/C3BF9A80191B473FFF61AFCF248B2AF9_810_590.jpg",
-   "entrada": "armaf club de nuit urban man elixir",
-   "alvo": null,
-   "preco": 360.99,
-   "loja": "Magazine Luiza",
-   "fonte": "Zoom",
-   "n_lojas": 1,
-   "aproximado": false,
-   "analise": {
-    "dias_historico": 56,
-    "mediana": 360.99,
-    "minimo": 360.99,
-    "maximo": 360.99,
-    "minimo_data": "2026-10-05",
-    "dif_mediana": 0.0,
-    "pico_recente": 360.99,
-    "veredito": "normal",
-    "titulo": "Preço normal",
-    "explicacao": "Perto do preço normal dos últimos 30 dias (R$ 360,99). O mínimo já visto foi R$ 360,99."
-   },
-   "serie": [
-    [
-     "2026-10-05",
-     360.99
-    ],
-    [
-     "2026-10-06",
-     360.99
-    ],
-    [
-     "2026-10-07",
-     360.99
-    ],
-    [
-     "2026-10-08",
-     360.99
-    ],
-    [
-     "2026-10-09",
-     360.99
-    ],
-    [
-     "2026-10-10",
-     360.99
-    ],
-    [
-     "2026-10-11",
-     360.99
-    ],
-    [
-     "2026-10-12",
-     360.99
-    ],
-    [
-     "2026-10-13",
-     360.99
-    ],
-    [
-     "2026-10-14",
-     360.99
-    ],
-    [
-     "2026-10-15",
-     360.99
-    ],
-    [
-     "2026-10-16",
-     360.99
-    ],
-    [
-     "2026-10-17",
-     360.99
-    ],
-    [
-     "2026-10-18",
-     360.99
-    ],
-    [
-     "2026-10-19",
-     360.99
-    ],
-    [
-     "2026-10-20",
-     360.99
-    ],
-    [
-     "2026-10-21",
-     360.99
-    ],
-    [
-     "2026-10-22",
-     360.99
-    ],
-    [
-     "2026-10-23",
-     360.99
-    ],
-    [
-     "2026-10-24",
-     360.99
-    ],
-    [
-     "2026-10-25",
-     360.99
-    ],
-    [
-     "2026-10-26",
-     360.99
-    ],
-    [
-     "2026-10-27",
-     360.99
-    ],
-    [
-     "2026-10-28",
-     360.99
-    ],
-    [
-     "2026-10-29",
-     360.99
-    ],
-    [
-     "2026-10-30",
-     360.99
-    ],
-    [
-     "2026-10-31",
-     360.99
-    ],
-    [
-     "2026-11-01",
-     360.99
-    ],
-    [
-     "2026-11-02",
-     360.99
-    ],
-    [
-     "2026-11-03",
-     360.99
-    ],
-    [
-     "2026-11-04",
-     360.99
-    ],
-    [
-     "2026-11-05",
-     360.99
-    ],
-    [
-     "2026-11-06",
-     360.99
-    ],
-    [
-     "2026-11-07",
-     360.99
-    ],
-    [
-     "2026-11-08",
-     360.99
-    ],
-    [
-     "2026-11-09",
-     360.99
-    ],
-    [
-     "2026-11-10",
-     360.99
-    ],
-    [
-     "2026-11-11",
-     360.99
-    ],
-    [
-     "2026-11-12",
-     360.99
-    ],
-    [
-     "2026-11-13",
-     360.99
-    ],
-    [
-     "2026-11-14",
-     360.99
-    ],
-    [
-     "2026-11-15",
-     360.99
-    ],
-    [
-     "2026-11-16",
-     360.99
-    ],
-    [
-     "2026-11-17",
-     360.99
-    ],
-    [
-     "2026-11-18",
-     360.99
-    ],
-    [
-     "2026-11-19",
-     360.99
-    ],
-    [
-     "2026-11-20",
-     360.99
-    ],
-    [
-     "2026-11-21",
-     360.99
-    ],
-    [
-     "2026-11-22",
-     360.99
-    ],
-    [
-     "2026-11-23",
-     360.99
-    ],
-    [
-     "2026-11-24",
-     360.99
-    ],
-    [
-     "2026-11-25",
-     360.99
-    ],
-    [
-     "2026-11-26",
-     360.99
-    ],
-    [
-     "2026-11-27",
-     360.99
-    ],
-    [
-     "2026-11-28",
-     360.99
-    ],
-    [
-     "2026-11-29",
-     360.99
-    ],
-    [
-     "2026-11-30",
-     360.99
-    ]
-   ]
-  },
-  {
-   "id": "13334090",
-   "nome": "Perfume Maison Alhambra Infini Oud Edp 100mL",
-   "url": "https://www.zoom.com.br/perfume/perfume-maison-alhambra-infini-oud-edp-100ml",
-   "imagem": "https://image.zst.com.br/0D669C3CA268DA148AB1F0471C87CE65_810_590.jpg",
-   "entrada": "maison alhambra victorioso",
-   "alvo": null,
-   "preco": 379.0,
-   "loja": "Americanas",
-   "fonte": "Zoom",
-   "n_lojas": 1,
-   "aproximado": true,
-   "analise": {
-    "dias_historico": 27,
-    "mediana": 379.0,
-    "minimo": 379.0,
-    "maximo": 379.0,
-    "minimo_data": "2026-11-03",
-    "dif_mediana": 0.0,
-    "pico_recente": 379.0,
-    "veredito": "normal",
-    "titulo": "Preço normal",
-    "explicacao": "Perto do preço normal dos últimos 30 dias (R$ 379,00). O mínimo já visto foi R$ 379,00."
-   },
-   "serie": [
-    [
-     "2026-11-03",
-     379.0
-    ],
-    [
-     "2026-11-04",
-     379.0
-    ],
-    [
-     "2026-11-05",
-     379.0
-    ],
-    [
-     "2026-11-06",
-     379.0
-    ],
-    [
-     "2026-11-07",
-     379.0
-    ],
-    [
-     "2026-11-08",
-     379.0
-    ],
-    [
-     "2026-11-09",
-     379.0
-    ],
-    [
-     "2026-11-10",
-     379.0
-    ],
-    [
-     "2026-11-11",
-     379.0
-    ],
-    [
-     "2026-11-12",
-     379.0
-    ],
-    [
-     "2026-11-13",
-     379.0
-    ],
-    [
-     "2026-11-14",
-     379.0
-    ],
-    [
-     "2026-11-15",
-     379.0
-    ],
-    [
-     "2026-11-16",
-     379.0
-    ],
-    [
-     "2026-11-17",
-     379.0
-    ],
-    [
-     "2026-11-18",
-     379.0
-    ],
-    [
-     "2026-11-19",
-     379.0
-    ],
-    [
-     "2026-11-20",
-     379.0
-    ],
-    [
-     "2026-11-21",
-     379.0
-    ],
-    [
-     "2026-11-22",
-     379.0
-    ],
-    [
-     "2026-11-23",
-     379.0
-    ],
-    [
-     "2026-11-24",
-     379.0
-    ],
-    [
-     "2026-11-25",
-     379.0
-    ],
-    [
-     "2026-11-26",
-     379.0
-    ],
-    [
-     "2026-11-27",
-     379.0
-    ],
-    [
-     "2026-11-28",
-     379.0
-    ],
-    [
-     "2026-11-29",
-     379.0
-    ],
-    [
-     "2026-11-30",
-     379.0
-    ]
-   ]
-  },
-  {
-   "id": "9644667",
-   "nome": "Zaad Eau De Parfum - 95ml",
-   "url": "https://www.zoom.com.br/perfume/zaad-eau-de-parfum-95ml",
-   "imagem": "https://image.zst.com.br/58012DF04FF625B9FADA209CCF3A9DCF_810_590.jpg",
-   "entrada": "https://www.zoom.com.br/perfume/zaad-eau-de-parfum-95ml?_lc=88&experiencevariant=cro-12-2&searchterm=Zaad",
-   "alvo": null,
-   "preco": 319.9,
-   "loja": "Amazon",
-   "fonte": "Zoom",
-   "n_lojas": 1,
-   "aproximado": false,
-   "analise": {
-    "dias_historico": 45,
-    "mediana": 319.9,
-    "minimo": 299.9,
-    "maximo": 319.9,
-    "minimo_data": "2026-10-16",
-    "dif_mediana": 0.0,
-    "pico_recente": 319.9,
-    "veredito": "normal",
-    "titulo": "Preço normal",
-    "explicacao": "Perto do preço normal dos últimos 30 dias (R$ 319,90). O mínimo já visto foi R$ 299,90."
-   },
-   "serie": [
-    [
-     "2026-10-16",
-     299.9
-    ],
-    [
-     "2026-10-17",
-     299.9
-    ],
-    [
-     "2026-10-18",
-     299.9
-    ],
-    [
-     "2026-10-19",
-     319.9
-    ],
-    [
-     "2026-10-20",
-     319.9
-    ],
-    [
-     "2026-10-21",
-     319.9
-    ],
-    [
-     "2026-10-22",
-     319.9
-    ],
-    [
-     "2026-10-23",
-     319.9
-    ],
-    [
-     "2026-10-24",
-     319.9
-    ],
-    [
-     "2026-10-25",
-     319.9
-    ],
-    [
-     "2026-10-26",
-     319.9
-    ],
-    [
-     "2026-10-27",
-     319.9
-    ],
-    [
-     "2026-10-28",
-     319.9
-    ],
-    [
-     "2026-10-29",
-     319.9
-    ],
-    [
-     "2026-10-30",
-     319.9
-    ],
-    [
-     "2026-10-31",
-     319.9
-    ],
-    [
-     "2026-11-01",
-     319.9
-    ],
-    [
-     "2026-11-02",
-     319.9
-    ],
-    [
-     "2026-11-03",
-     319.9
-    ],
-    [
-     "2026-11-04",
-     319.9
-    ],
-    [
-     "2026-11-05",
-     319.9
-    ],
-    [
-     "2026-11-06",
-     319.9
-    ],
-    [
-     "2026-11-07",
-     319.9
-    ],
-    [
-     "2026-11-08",
-     319.9
-    ],
-    [
-     "2026-11-09",
-     319.9
-    ],
-    [
-     "2026-11-10",
-     319.9
-    ],
-    [
-     "2026-11-11",
-     319.9
-    ],
-    [
-     "2026-11-12",
-     319.9
-    ],
-    [
-     "2026-11-13",
-     319.9
-    ],
-    [
-     "2026-11-14",
-     319.9
-    ],
-    [
-     "2026-11-15",
-     319.9
-    ],
-    [
-     "2026-11-16",
-     319.9
-    ],
-    [
-     "2026-11-17",
-     319.9
-    ],
-    [
-     "2026-11-18",
-     319.9
-    ],
-    [
-     "2026-11-19",
-     319.9
-    ],
-    [
-     "2026-11-20",
-     319.9
-    ],
-    [
-     "2026-11-21",
-     319.9
-    ],
-    [
-     "2026-11-22",
-     319.9
-    ],
-    [
-     "2026-11-23",
-     319.9
-    ],
-    [
-     "2026-11-24",
-     319.9
-    ],
-    [
-     "2026-11-25",
-     319.9
-    ],
-    [
-     "2026-11-26",
-     319.9
-    ],
-    [
-     "2026-11-27",
-     303.9
-    ],
-    [
-     "2026-11-28",
-     303.9
-    ],
-    [
-     "2026-11-29",
-     319.9
-    ],
-    [
-     "2026-11-30",
-     319.9
-    ]
-   ]
-  },
-  {
-   "id": "13186119",
-   "nome": "Smartwatch Samsung Watch Ultra LTE 47,0 mm",
-   "url": "https://www.zoom.com.br/smartwatch/smartwatch-samsung-galaxy-watch-ultra-4g-47-0-mm",
-   "imagem": "https://image.zst.com.br/C8C20AFF764A11115D348F124639B800_810_590.jpg",
-   "entrada": "https://www.zoom.com.br/smartwatch/smartwatch-samsung-galaxy-watch-ultra-4g-47-0-mm?_lc=88&experiencevariant=cro-12-2&searchterm=samsung%20watch%208",
-   "alvo": null,
-   "preco": 4239.99,
-   "loja": "Magazine Luiza",
-   "fonte": "Zoom",
-   "n_lojas": 1,
-   "aproximado": false,
-   "analise": {
-    "dias_historico": 51,
-    "mediana": 3157.0,
-    "minimo": 1872.9,
-    "maximo": 4239.99,
-    "minimo_data": "2026-10-21",
-    "dif_mediana": 34.3,
-    "pico_recente": 4239.99,
-    "veredito": "caro",
-    "titulo": "Acima do normal",
-    "explicacao": "34% acima do preço normal (R$ 3.157,00). Se aparecer 'desconto' em cima disso, desconfie."
-   },
-   "serie": [
-    [
-     "2026-10-10",
-     2199.0
-    ],
-    [
-     "2026-10-11",
-     2443.33
-    ],
-    [
-     "2026-10-12",
-     2443.33
-    ],
-    [
-     "2026-10-13",
-     2443.33
-    ],
-    [
-     "2026-10-14",
-     2443.33
-    ],
-    [
-     "2026-10-15",
-     2329.0
-    ],
-    [
-     "2026-10-16",
-     2329.0
-    ],
-    [
-     "2026-10-17",
-     2329.0
-    ],
-    [
-     "2026-10-18",
-     2329.0
-    ],
-    [
-     "2026-10-19",
-     2329.0
-    ],
-    [
-     "2026-10-20",
-     2329.0
-    ],
-    [
-     "2026-10-21",
-     1872.9
-    ],
-    [
-     "2026-10-22",
-     1999.0
-    ],
-    [
-     "2026-10-23",
-     1999.0
-    ],
-    [
-     "2026-10-24",
-     1999.0
-    ],
-    [
-     "2026-10-25",
-     1999.0
-    ],
-    [
-     "2026-10-26",
-     1999.0
-    ],
-    [
-     "2026-10-27",
-     1999.0
-    ],
-    [
-     "2026-10-28",
-     1999.0
-    ],
-    [
-     "2026-10-29",
-     1999.0
-    ],
-    [
-     "2026-10-30",
-     1999.0
-    ],
-    [
-     "2026-10-31",
-     1999.0
-    ],
-    [
-     "2026-11-01",
-     1999.0
-    ],
-    [
-     "2026-11-02",
-     3157.0
-    ],
-    [
-     "2026-11-03",
-     3157.0
-    ],
-    [
-     "2026-11-04",
-     3157.0
-    ],
-    [
-     "2026-11-05",
-     2234.12
-    ],
-    [
-     "2026-11-06",
-     2234.12
-    ],
-    [
-     "2026-11-07",
-     3157.0
-    ],
-    [
-     "2026-11-08",
-     3157.0
-    ],
-    [
-     "2026-11-09",
-     3157.0
-    ],
-    [
-     "2026-11-10",
-     3157.0
-    ],
-    [
-     "2026-11-11",
-     3157.0
-    ],
-    [
-     "2026-11-12",
-     3157.0
-    ],
-    [
-     "2026-11-13",
-     3157.0
-    ],
-    [
-     "2026-11-14",
-     3157.0
-    ],
-    [
-     "2026-11-15",
-     3157.0
-    ],
-    [
-     "2026-11-16",
-     3157.0
-    ],
-    [
-     "2026-11-17",
-     3157.0
-    ],
-    [
-     "2026-11-18",
-     3157.0
-    ],
-    [
-     "2026-11-19",
-     3157.0
-    ],
-    [
-     "2026-11-20",
-     3157.0
-    ],
-    [
-     "2026-11-21",
-     3157.0
-    ],
-    [
-     "2026-11-22",
-     3157.0
-    ],
-    [
-     "2026-11-23",
-     3157.0
-    ],
-    [
-     "2026-11-24",
-     3157.0
-    ],
-    [
-     "2026-11-25",
-     1999.0
-    ],
-    [
-     "2026-11-26",
-     2998.0
-    ],
-    [
-     "2026-11-27",
-     4239.99
-    ],
-    [
-     "2026-11-28",
-     4239.99
-    ],
-    [
-     "2026-11-29",
-     4239.99
-    ],
-    [
-     "2026-11-30",
-     1779.25
-    ]
-   ]
-  },
   {
    "id": "lacadordeofertas-com-br-0cba33a2b1",
    "nome": "Passaporte Parque Aquático Indoor c/ Águas Termais",
@@ -1110,7 +15,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 12,
+    "dias_historico": 13,
     "mediana": 149.9,
     "minimo": 149.9,
     "maximo": 149.9,
@@ -1173,6 +78,10 @@
     [
      "2026-11-30",
      149.9
+    ],
+    [
+     "2026-12-01",
+     149.9
     ]
    ]
   },
@@ -1189,7 +98,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 12,
+    "dias_historico": 13,
     "mediana": 129.9,
     "minimo": 129.9,
     "maximo": 129.9,
@@ -1252,6 +161,10 @@
     [
      "2026-11-30",
      129.9
+    ],
+    [
+     "2026-12-01",
+     129.9
     ]
    ]
   },
@@ -1268,7 +181,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 8,
+    "dias_historico": 9,
     "mediana": 48.93,
     "minimo": 48.93,
     "maximo": 48.93,
@@ -1315,6 +228,10 @@
     [
      "2026-11-30",
      48.93
+    ],
+    [
+     "2026-12-01",
+     48.93
     ]
    ]
   },
@@ -1332,7 +249,7 @@
    "favorito": true,
    "obs": "23% OFF (de R$ 403). Frete grátis",
    "analise": {
-    "dias_historico": 1,
+    "dias_historico": 2,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1368,7 +285,7 @@
    "favorito": true,
    "obs": "R$ 38,90 com cupom. Frete grátis",
    "analise": {
-    "dias_historico": 2,
+    "dias_historico": 3,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1408,7 +325,7 @@
    "favorito": true,
    "obs": "39% OFF (de R$ 39,90). Frete grátis",
    "analise": {
-    "dias_historico": 2,
+    "dias_historico": 3,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1448,7 +365,7 @@
    "favorito": true,
    "obs": "A Amazon diz: preço caiu 2% (custava R$ 25,49 quando foi adicionado)",
    "analise": {
-    "dias_historico": 0,
+    "dias_historico": 1,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1480,7 +397,7 @@
    "favorito": true,
    "obs": "34% off em oferta por tempo limitado",
    "analise": {
-    "dias_historico": 1,
+    "dias_historico": 2,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1516,7 +433,7 @@
    "favorito": true,
    "obs": null,
    "analise": {
-    "dias_historico": 1,
+    "dias_historico": 2,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1552,7 +469,7 @@
    "favorito": true,
    "obs": "Entrega grátis para membros Prime",
    "analise": {
-    "dias_historico": 1,
+    "dias_historico": 2,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1588,7 +505,7 @@
    "favorito": true,
    "obs": "10% off em oferta por tempo limitado",
    "analise": {
-    "dias_historico": 2,
+    "dias_historico": 3,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1616,6 +533,26 @@
   }
  ],
  "erros": [
+  {
+   "entrada": "Nardo Oud Extrait de Parfum",
+   "erro": "falha ao baixar https://www.zoom.com.br/perfume/perfume-unisex-al-haramain-amber-oud-exclusif-bleu-extrait-de-parfum-60-ml: HTTP Error 403: Forbidden"
+  },
+  {
+   "entrada": "armaf club de nuit urban man elixir",
+   "erro": "falha ao baixar https://www.zoom.com.br/perfume/armaf-club-de-nuit-urban-man-elixir-eau-de-parfum-perfume-masculino: HTTP Error 403: Forbidden"
+  },
+  {
+   "entrada": "maison alhambra victorioso",
+   "erro": "falha ao baixar https://www.zoom.com.br/perfume/perfume-maison-alhambra-infini-oud-edp-100ml: HTTP Error 403: Forbidden"
+  },
+  {
+   "entrada": "https://www.zoom.com.br/perfume/zaad-eau-de-parfum-95ml?_lc=88&experiencevariant=cro-12-2&searchterm=Zaad",
+   "erro": "falha ao baixar https://www.zoom.com.br/perfume/zaad-eau-de-parfum-95ml: HTTP Error 403: Forbidden"
+  },
+  {
+   "entrada": "https://www.zoom.com.br/smartwatch/smartwatch-samsung-galaxy-watch-ultra-4g-47-0-mm?_lc=88&experiencevariant=cro-12-2&searchterm=samsung%20watch%208",
+   "erro": "falha ao baixar https://www.zoom.com.br/smartwatch/smartwatch-samsung-galaxy-watch-ultra-4g-47-0-mm: HTTP Error 403: Forbidden"
+  },
   {
    "entrada": "https://www.magazineluiza.com.br/prato-raso-fiore-ceramica-azul-acasa-acasa/p/fb8jhjc7e2/ud/prra/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=angeloni2&utm_term=e89246f7d59b4352adc55ee78f40a60a&utm_campaign=e89246f7d59b4352adc55ee78f40a60a",
    "erro": "magazineluiza.com.br não deixou ler a página (bloqueia leitura automática ou o link está errado): falha ao baixar https://www.magazineluiza.com.br/prato-raso-fiore-ceramica-azul-acasa-acasa/p/fb8jhjc7e2/ud/prra/?utm_source=zoom&utm_medium=cpa&partner_id=77341&utm_content=none_roa_amp_4p_cpa_none_tod_none&seller_id=angeloni2&utm_term=e89246f7d59b4352adc55ee78f40a60a&utm_campaign=e89246f7d59b4352adc55ee78f40a60a: HTTP Error 403: Forbidden"
