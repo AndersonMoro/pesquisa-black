@@ -190,7 +190,7 @@
    "loja": "Amazon"
   },
   "2026-12-02": {
-   "preco": 319.9,
+   "preco": 303.9,
    "loja": "Amazon"
   }
  },
@@ -881,6 +881,12 @@
   },
   {
    "quando": "2026-12-02T00:38-03:00",
+   "preco": 319.9,
+   "loja": "Amazon",
+   "n_lojas": 1
+  },
+  {
+   "quando": "2026-12-02T08:06-03:00",
    "preco": 319.9,
    "loja": "Amazon",
    "n_lojas": 1
