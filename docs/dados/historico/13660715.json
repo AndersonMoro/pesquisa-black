@@ -960,6 +960,12 @@
    "preco": 1181.89,
    "loja": "Webcontinental",
    "n_lojas": 1
+  },
+  {
+   "quando": "2026-12-01T22:06-03:00",
+   "preco": 1181.89,
+   "loja": "Webcontinental",
+   "n_lojas": 1
   }
  ],
  "lojas": {

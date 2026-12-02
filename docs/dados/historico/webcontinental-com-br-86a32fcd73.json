@@ -372,6 +372,12 @@
    "preco": 48.93,
    "loja": "webcontinental.com.br",
    "n_lojas": 1
+  },
+  {
+   "quando": "2026-12-01T22:06-03:00",
+   "preco": 48.93,
+   "loja": "webcontinental.com.br",
+   "n_lojas": 1
   }
  ],
  "lojas": {},
