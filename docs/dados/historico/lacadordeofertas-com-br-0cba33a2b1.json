@@ -56,6 +56,10 @@
   "2026-12-01": {
    "preco": 149.9,
    "loja": "lacadordeofertas.com.br"
+  },
+  "2026-12-02": {
+   "preco": 149.9,
+   "loja": "lacadordeofertas.com.br"
   }
  },
  "coletas": [
@@ -595,6 +599,12 @@
   },
   {
    "quando": "2026-12-01T22:06-03:00",
+   "preco": 149.9,
+   "loja": "lacadordeofertas.com.br",
+   "n_lojas": 1
+  },
+  {
+   "quando": "2026-12-02T00:38-03:00",
    "preco": 149.9,
    "loja": "lacadordeofertas.com.br",
    "n_lojas": 1

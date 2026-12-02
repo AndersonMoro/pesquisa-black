@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T22:06-03:00",
+ "atualizado": "2026-12-02T00:38-03:00",
  "fonte": "Amazon, Mercado Livre, Zoom, lacadordeofertas.com.br, webcontinental.com.br",
  "produtos": [
   {
@@ -15,7 +15,7 @@
    "n_lojas": 1,
    "aproximado": true,
    "analise": {
-    "dias_historico": 57,
+    "dias_historico": 58,
     "mediana": 909.14,
     "minimo": 852.33,
     "maximo": 1181.89,
@@ -258,6 +258,10 @@
     [
      "2026-12-01",
      1181.89
+    ],
+    [
+     "2026-12-02",
+     1181.89
     ]
    ]
   },
@@ -274,7 +278,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 57,
+    "dias_historico": 58,
     "mediana": 360.99,
     "minimo": 360.99,
     "maximo": 360.99,
@@ -517,6 +521,10 @@
     [
      "2026-12-01",
      360.99
+    ],
+    [
+     "2026-12-02",
+     360.99
     ]
    ]
   },
@@ -533,7 +541,7 @@
    "n_lojas": 1,
    "aproximado": true,
    "analise": {
-    "dias_historico": 28,
+    "dias_historico": 29,
     "mediana": 379.0,
     "minimo": 379.0,
     "maximo": 379.0,
@@ -660,6 +668,10 @@
     [
      "2026-12-01",
      379.0
+    ],
+    [
+     "2026-12-02",
+     379.0
     ]
    ]
   },
@@ -676,7 +688,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 46,
+    "dias_historico": 47,
     "mediana": 319.9,
     "minimo": 299.9,
     "maximo": 319.9,
@@ -875,6 +887,10 @@
     [
      "2026-12-01",
      303.9
+    ],
+    [
+     "2026-12-02",
+     319.9
     ]
    ]
   },
@@ -891,7 +907,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 52,
+    "dias_historico": 53,
     "mediana": 3157.0,
     "minimo": 1779.25,
     "maximo": 4239.99,
@@ -1114,6 +1130,10 @@
     [
      "2026-12-01",
      4239.99
+    ],
+    [
+     "2026-12-02",
+     4239.99
     ]
    ]
   },
@@ -1130,7 +1150,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 13,
+    "dias_historico": 14,
     "mediana": 149.9,
     "minimo": 149.9,
     "maximo": 149.9,
@@ -1197,6 +1217,10 @@
     [
      "2026-12-01",
      149.9
+    ],
+    [
+     "2026-12-02",
+     149.9
     ]
    ]
   },
@@ -1213,7 +1237,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 13,
+    "dias_historico": 14,
     "mediana": 129.9,
     "minimo": 129.9,
     "maximo": 129.9,
@@ -1280,6 +1304,10 @@
     [
      "2026-12-01",
      129.9
+    ],
+    [
+     "2026-12-02",
+     129.9
     ]
    ]
   },
@@ -1296,7 +1324,7 @@
    "n_lojas": 1,
    "aproximado": false,
    "analise": {
-    "dias_historico": 9,
+    "dias_historico": 10,
     "mediana": 48.93,
     "minimo": 48.93,
     "maximo": 48.93,
@@ -1347,6 +1375,10 @@
     [
      "2026-12-01",
      48.93
+    ],
+    [
+     "2026-12-02",
+     48.93
     ]
    ]
   },
@@ -1364,7 +1396,7 @@
    "favorito": true,
    "obs": "Frete grátis",
    "analise": {
-    "dias_historico": 2,
+    "dias_historico": 3,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1404,7 +1436,7 @@
    "favorito": true,
    "obs": "Frete grátis",
    "analise": {
-    "dias_historico": 3,
+    "dias_historico": 4,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1448,7 +1480,7 @@
    "favorito": true,
    "obs": "25% OFF (de R$ 39,90). Frete grátis",
    "analise": {
-    "dias_historico": 3,
+    "dias_historico": 4,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1492,7 +1524,7 @@
    "favorito": true,
    "obs": "A Amazon diz: preço caiu 2% (custava R$ 25,49 quando foi adicionado)",
    "analise": {
-    "dias_historico": 1,
+    "dias_historico": 2,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1528,7 +1560,7 @@
    "favorito": true,
    "obs": "Entrega grátis para membros Prime",
    "analise": {
-    "dias_historico": 2,
+    "dias_historico": 3,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1568,7 +1600,7 @@
    "favorito": true,
    "obs": null,
    "analise": {
-    "dias_historico": 2,
+    "dias_historico": 3,
     "mediana": null,
     "minimo": null,
     "maximo": null,
@@ -1608,7 +1640,7 @@
    "favorito": true,
    "obs": "A Amazon diz: preço caiu 10% (custava R$ 39,99 quando foi adicionado). Entrega grátis para membros Prime",
    "analise": {
-    "dias_historico": 2,
+    "dias_historico": 3,
     "mediana": null,
     "minimo": null,
     "maximo": null,
