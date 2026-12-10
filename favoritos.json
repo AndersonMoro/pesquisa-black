@@ -1,9 +1,9 @@
 {
-  "quando": "2026-12-10T09:11:00-03:00",
+  "quando": "2026-12-10T22:10:00-03:00",
   "itens": [
-    {"loja": "Mercado Livre", "nome": "Mala De Viagem Avião Policarbonato 10kg", "preco": 382.85, "url": "https://produto.mercadolivre.com.br/MLB-5233249998-mala-de-viagem-avio-policarbonato-10kg-_JM", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_804684-MLB91955878105_092025-V-mala-de-viagem-avio-policarbonato-10kg.webp", "obs": "5% OFF (de R$ 403); frete grátis"},
-    {"loja": "Mercado Livre", "nome": "Regata Masculina Modeladora Slim Alta Compressão Cinta Homem Preto 3xl", "preco": 37.9, "url": "https://www.mercadolivre.com.br/regata-masculina-modeladora-slim-alta-compressao-cinta-homem/up/MLBU4220998477", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_851084-MLB114187941369_072026-V.webp", "obs": "36% OFF (de R$ 59,90); frete grátis"},
-    {"loja": "Mercado Livre", "nome": "Camisas Plus Size Térmica Segunda Pele Proteção Uv Premium Preto Liso G3 (50)", "preco": 29.9, "url": "https://www.mercadolivre.com.br/camisas-plus-size-termica-segunda-pele-protecao-uv-premium/up/MLBU3928471781", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_621731-MLB105977865256_022026-V.webp", "obs": "25% OFF (de R$ 39,90); frete grátis"}
+    {"loja": "Mercado Livre", "nome": "Mala De Viagem Avião Policarbonato 10kg", "preco": 382.85, "url": "https://produto.mercadolivre.com.br/MLB-5233249998-mala-de-viagem-avio-policarbonato-10kg-_JM", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_804684-MLB91955878105_092025-V-mala-de-viagem-avio-policarbonato-10kg.webp", "obs": "5% OFF (de R$ 403); Frete grátis"},
+    {"loja": "Mercado Livre", "nome": "Regata Masculina Modeladora Slim Alta Compressão Cinta Homem Preto 3xl", "preco": 37.9, "url": "https://www.mercadolivre.com.br/regata-masculina-modeladora-slim-alta-compressao-cinta-homem/up/MLBU4220998477", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_851084-MLB114187941369_072026-V.webp", "obs": "36% OFF (de R$ 59,90); Frete grátis"},
+    {"loja": "Mercado Livre", "nome": "Camisas Plus Size Térmica Segunda Pele Proteção Uv Premium Preto Liso G3 (50)", "preco": 29.9, "url": "https://www.mercadolivre.com.br/camisas-plus-size-termica-segunda-pele-protecao-uv-premium/up/MLBU3928471781", "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_621731-MLB105977865256_022026-V.webp", "obs": "25% OFF (de R$ 39,90); Frete grátis"}
   ],
-  "falhas": [{"loja": "Amazon", "erro": "site bloqueado no Claude in Chrome (restrição de segurança); lista não foi aberta"}]
+  "falhas": [{"loja": "Amazon", "erro": "site bloqueado pela extensão Claude in Chrome (restrição de segurança)"}]
 }
