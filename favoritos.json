@@ -1,9 +1,9 @@
 {
-  "quando": "2026-12-13T09:11:00-03:00",
+  "quando": "2026-12-14T20:05:00-03:00",
   "itens": [
     {"loja": "Mercado Livre", "nome": "Mala De Viagem Avião Policarbonato 10kg", "preco": 403.0, "url": "https://produto.mercadolivre.com.br/MLB-5233249998-mala-de-viagem-avio-policarbonato-10kg-_JM", "obs": "Frete grátis"},
     {"loja": "Mercado Livre", "nome": "Regata Masculina Modeladora Slim Alta Compressão Cinta Homem Preto 3xl", "preco": 37.9, "url": "https://www.mercadolivre.com.br/regata-masculina-modeladora-slim-alta-compressao-cinta-homem/up/MLBU4220998477", "obs": "36% OFF (de R$ 59,90); Frete grátis"},
-    {"loja": "Mercado Livre", "nome": "Camisas Plus Size Térmica Segunda Pele Proteção Uv Premium Preto Liso G3 (50)", "preco": 29.9, "url": "https://www.mercadolivre.com.br/camisas-plus-size-termica-segunda-pele-protecao-uv-premium/up/MLBU3928471781", "obs": "25% OFF (de R$ 39,90); Frete grátis"}
+    {"loja": "Mercado Livre", "nome": "Camisas Plus Size Térmica Segunda Pele Proteção Uv Premium Preto Liso G3 (50)", "preco": 22.89, "url": "https://www.mercadolivre.com.br/camisas-plus-size-termica-segunda-pele-protecao-uv-premium/up/MLBU3928471781", "obs": "42% OFF (de R$ 39,90); Frete grátis"}
   ],
-  "falhas": [{"loja": "Amazon", "erro": "navegador sem permissão para abrir amazon.com.br"}]
+  "falhas": [{"loja": "Amazon", "erro": "o navegador Claude in Chrome não tem permissão para acessar amazon.com.br"}]
 }
